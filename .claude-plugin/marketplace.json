@@ -1,0 +1,7 @@
+{
+  "name": "otaku-content-kit",
+  "owner": { "name": "umerbro25-oss" },
+  "plugins": [
+    { "name": "otaku-content-kit", "source": "./", "description": "Anime, manga and novel content research skills." }
+  ]
+}

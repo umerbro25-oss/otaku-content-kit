@@ -1,0 +1,8 @@
+{
+  "name": "otaku-content-kit",
+  "version": "0.1.0",
+  "description": "Research fan theories and recommendation lists for anime, manga and novels on YouTube, and add new titles to your own guide site.",
+  "author": { "name": "umerbro25-oss" },
+  "license": "MIT",
+  "keywords": ["anime", "manga", "light-novels", "youtube", "content-research"]
+}
